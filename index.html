@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pinterest</title>
+    <link rel="icon" type="image.png" href="logo.png">
+</head>
+<body>
+    <div class="container">
+        <img class="settings" src="settings.png">
+        <div class="icons">
+            <img class="pinterest" src="logo.png">
+            <img class="home" src="home.png">
+            <img class="create" src="create.png">
+            <img class="notify" src="notify.png">
+            <img class="message" src="message.png">
+        </div>
+        <div class="photos">
+            <img class="tokyo" src="tokyo.jpeg">
+            <img class="layout" src="layout.jpeg">
+            <img class="thetrumanshow" src="thetrumanshow.jpeg">
+            <img class="lamborgini" src="lamborgini.jpeg">
+            <img class="saul" src="bettercallsaul.jpeg">
+            <img class="silver" src="silversurfer.jpeg">
+            <img class="seven" src="seven.jpeg">
+            <img class="oppenheimer" src="Oppenheimer Poster.jpeg">
+            <img class="foden" src="foden.jpeg">
+            <img class="chico" src="Francisco Lachowski (chico).jpeg">
+            <img class="peacemaker" src="peacemaker.jpeg">
+            <img class="player" src="player.jpeg">
+            <img class="rashford" src="rashford.jpeg">
+            <img class="senna" src="senna.jpeg">
+            <img class="doakes" src="sergeantjamesdoakes.jpeg">
+            <img class="car" src="car.jpeg">
+            <img class="fight" src="fightclub.jpeg">
+            <img class="gallery" src="gallery.jpeg">
+            <img class="lego" src="lego.jpeg">
+            <img class="obama" src="obama.jpeg">
+            <img class="haverts" src="Kai Haverts.jpeg">
+            <img class="forget" src="Forget I said that.jpeg">
+            <img class="patrick" src="Patrick Bateman.jpeg">
+            <img class="egg" src="eggs.jpeg">
+            <img class="shirt" src="shirts.jpeg">
+            <img class="triad" src="THE DARK TRAID.jpeg">
+            <img class="silence" src="silence.jpeg">
+            <img class="miles" src="Miles Morales Wallpaper.jpeg">
+            <img class="matchday" src="matchday.jpeg">
+            <img class="doomsday" src="doomsday.jpeg">
+            <img class="brutal" src="brutal.jpeg">
+            <img class="metroman" src="metroman.jpeg">
+            <img class="interstellar" src="interstellar.jpeg">
+            <img class="blacknoir" src="Black Noir.jpeg">
+            <img class="dune" src="dune.jpeg">
+            <img class="batman" src="Batman (2022) Posters.jpeg">
+            <img class="brutal" src="brutal.jpeg">
+            <img class="greece" src="greece.jpeg">
+            <img class="holy" src="HOLY AIRBALL.jpeg">
+            <img class="pulp" src="Pulp Fiction.jpeg">
+            <img class="thegodfather" src="thegodfather.jpeg">
+            <img class="oppen" src="oppen.jpeg">
+            <img class="robert" src="robert.jpeg">
+            <img class="puskas" src="Puskas retro poster.jpeg">
+            <img class="dexter" src="Dexter ID card.jpeg">
+            <img class="butcher" src="Butcher oi.jpeg">
+            <img class="carinspace" src="car in space.jpeg">
+            <img class="carindesert" src="carindesert.jpeg">
+        </div>
+        <div class="search">
+            <input class="sear" type="Поиск" placeholder="Поиск">
+            <img class="iconsearch" src="searchicon.png">
+        </div>
+        <div class="ava">
+        <h2 class="b">B</h2>
+        <img class="arrow" src="icon-arrow-down.svg">
+        </div>
+    </div>
+</body>
+<style>
+    .container{
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    .icons{
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        margin-left: -8px;
+        margin-top: -10px;
+        padding-bottom: 533px;
+        gap: 45px;
+        background-color: white;
+        width: 100px;
+        height: 390px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        box-shadow: 0.1px 0.1px 3px rgba(0, 0, 0, 0.484);
+        position: fixed;
+    }
+    .photos{
+        margin-left: 130px;
+    }
+    .tokyo{
+        position: absolute;
+        width: 275px;
+        margin-left: -10px;
+        border-radius: 10px;
+        margin-top: 88px;
+        transition: 0.1s ease-in-out;
+    }
+    .tokyo:hover{
+        opacity: 90%;
+        transition: 0.1s ease-in-out;
+        cursor: pointer;
+    }
+    .layout{
+        position: absolute;
+        width: 275px;
+        margin-left: 285px;
+        border-radius: 10px;
+        margin-top: 88px;
+        transition: 0.1s ease-in-out;
+    }
+    .layout:hover{
+        transition: 0.1s ease-in-out;
+        opacity: 90%;
+        cursor: pointer;
+    }
+    .thetrumanshow{
+        position: absolute;
+        width: 275px;
+        margin-left: 580px;
+        border-radius: 10px;
+        margin-top: 88px;
+        transition: 0.1s ease-in-out;
+    }
+    .thetrumanshow:hover{
+        transition: 0.1s ease-in-out;
+        opacity: 90%;
+        cursor: pointer;
+    }
+    .lamborgini{
+        position: absolute;
+        width: 275px;
+        margin-left: 875px;
+        border-radius: 10px;
+        margin-top: 510px;
+        transition: 0.1s ease-in-out;
+    }
+    .lamborgini:hover{
+        transition: 0.1s ease-in-out;
+        opacity: 90%;
+        cursor: pointer;
+    }
+    .saul{
+        position: absolute;
+        width: 275px;
+        margin-left: 1170px;
+        border-radius: 10px;
+        margin-top: 88px;
+        transition: 0.1s ease-in-out;
+    }
+    .saul:hover{
+        transition: 0.1s ease-in-out;
+        opacity: 90%;
+        cursor: pointer;
+    }
+    .silver{
+        position: absolute;
+        width: 275px;
+        margin-left: -10px;
+        border-radius: 10px;
+        margin-top: 1045px;
+        transition: 0.1s ease-in-out;
+    }
+    .silver:hover{
+        transition: 0.1s ease-in-out;
+        opacity: 90%;
+        cursor: pointer;
+    }
+    .seven{
+        position: absolute;
+        width: 275px;
+        margin-left: 285px;
+        border-radius: 10px;
+        margin-top: 1455px;
+        transition: 0.1s ease-in-out;
+    }
+    .seven:hover{
+        transition: 0.1s ease-in-out;
+        opacity: 90%;
+        cursor: pointer;
+    }
+    .oppenheimer{
+        position: absolute;
+        width: 275px;
+        margin-left: 580px;
+        border-radius: 10px;
+        margin-top: 550px;
+        transition: 0.1s ease-in-out;
+    }
+    .oppenheimer:hover{
+        transition: 0.1s ease-in-out;
+        opacity: 90%;
+        cursor: pointer;
+    }
+    .foden{
+        position: absolute;
+        width: 275px;
+        margin-left: 875px;
+        border-radius: 10px;
+        margin-top: 88px;
+        transition: 0.1s ease-in-out;
+    }
+    .foden:hover{
+        transition: 0.1s ease-in-out;
+        opacity: 90%;
+        cursor: pointer;
+    }
+    .chico{
+        position: absolute;
+        width: 275px;
+        margin-left: 1170px;
+        border-radius: 10px;
+        margin-top: 550px;
+        transition: 0.1s ease-in-out;
+    }
+    .chico:hover{
+        transition: 0.1s ease-in-out;
+        opacity: 90%;
+        cursor: pointer;
+    }
+    .peacemaker{
+        position: absolute;
+        width: 275px;
+        margin-left: 1465px;
+        border-radius: 10px;
+        margin-top: 88px;
+        transition: 0.1s ease-in-out;
+    }
+    .peacemaker:hover{
+        transition: 0.1s ease-in-out;
+        opacity: 90%;
+        cursor: pointer;
+    }
+    .player{
+        position: absolute;
+        width: 275px;
+        margin-left: -10px;
+        border-radius: 10px;
+        margin-top: 2330px;
+        transition: 0.1s ease-in-out;
+    }
+    .player:hover{
+        transition: 0.1s ease-in-out;
+        opacity: 90%;
+        cursor: pointer;
+    }
+    .rashford{
+        position: absolute;
+        width: 275px;
+        margin-left: -10px;
+        border-radius: 10px;
+        margin-top: 2755px;
+        transition: 0.1s ease-in-out;
+    }
+    .rashford:hover{
+        transition: 0.1s ease-in-out;
+        opacity: 90%;
+        cursor: pointer;
+    }
+    .senna{
+        position: absolute;
+        width: 275px;
+        margin-left: -10px;
+        border-radius: 10px;
+        margin-top: 1835px;
+        transition: 0.1s ease-in-out;
+    }
+    .senna:hover{
+        transition: 0.1s ease-in-out;
+        opacity: 90%;
+        cursor: pointer;
+    }
+    .doakes{
+        position: absolute;
+        width: 275px;
+        margin-left: 285px;
+        border-radius: 10px;
+        margin-top: 1920px;
+        transition: 0.1s ease-in-out;
+    }
+    .doakes:hover{
+        transition: 0.1s ease-in-out;
+        opacity: 90%;
+        cursor: pointer;
+    }
+    .car{
+        position: absolute;
+        width: 275px;
+        margin-left: -10px;
+        border-radius: 10px;
+        margin-top: 3180px;
+        transition: 0.1s ease-in-out;
+    }
+    .car:hover{
+        transition: 0.1s ease-in-out;
+        opacity: 90%;
+        cursor: pointer;
+    }
+    .fight{
+        position: absolute;
+        width: 275px;
+        margin-left: -10px;
+        border-radius: 10px;
+        margin-top: 555px;
+        transition: 0.1s ease-in-out;
+    }
+    .fight:hover{
+        transition: 0.1s ease-in-out;
+        opacity: 90%;
+        cursor: pointer;
+    }
+    .gallery{
+        position: absolute;
+        width: 275px;
+        margin-left: -10px;
+        border-radius: 10px;
+        margin-top: 3535px;
+        transition: 0.1s ease-in-out;
+    }
+    .gallery:hover{
+        transition: 0.1s ease-in-out;
+        opacity: 90%;
+        cursor: pointer;
+    }
+    .lego{
+        position: absolute;
+        width: 275px;
+        margin-left: -10px;
+        border-radius: 10px;
+        margin-top: 1490px;
+        transition: 0.1s ease-in-out;
+    } 
+    .lego:hover{
+        transition: 0.1s ease-in-out;
+        opacity: 90%;
+        cursor: pointer;
+    }
+    .obama{
+        position: absolute;
+        width: 275px;
+        margin-left: 875px;
+        border-radius: 10px;
+        margin-top: 2780px;
+        border: 1px solid black;
+        transition: 0.1s ease-in-out;
+    } 
+    .obama:hover{
+        transition: 0.1s ease-in-out;
+        opacity: 90%;
+        cursor: pointer;
+    }
+    .haverts{
+        position: absolute;
+        width: 275px;
+        margin-left: 1465px;
+        border-radius: 10px;
+        margin-top: 3030px;
+        transition: 0.1s ease-in-out;
+    }
+    .haverts:hover{
+        transition: 0.1s ease-in-out;
+        opacity: 90%;
+        cursor: pointer;
+    }
+    .forget{
+        position: absolute;
+        width: 275px;
+        margin-left: 1170px;
+        border-radius: 10px;
+        margin-top: 3350px;
+        transition: 0.1s ease-in-out;
+    }
+    .forget:hover{
+        transition: 0.1s ease-in-out;
+        opacity: 90%;
+        cursor: pointer;
+    }
+    .patrick{
+        position: absolute;
+        width: 275px;
+        margin-left: 1465px;
+        border-radius: 10px;
+        margin-top: 2070px;
+        transition: 0.1s ease-in-out;
+    } 
+    .patrick:hover{
+        transition: 0.1s ease-in-out;
+        opacity: 90%;
+        cursor: pointer;
+    }
+    .egg{
+        position: absolute;
+        width: 275px;
+        margin-left: 1170px;
+        border-radius: 10px;
+        margin-top: 2295px;
+        transition: 0.1s ease-in-out;
+    }
+    .egg:hover{
+        transition: 0.1s ease-in-out;
+        opacity: 90%;
+        cursor: pointer;
+    }
+    .shirt{
+        position: absolute;
+        width: 275px;
+        margin-left: 1170px;
+        border-radius: 10px;
+        margin-top: 1845px;
+        border: 1px solid black;
+        transition: 0.1s ease-in-out;
+    }
+    .shirt:hover{
+        transition: 0.1s ease-in-out;
+        opacity: 90%;
+        cursor: pointer;
+    }
+    .triad{
+        position: absolute;
+        width: 275px;
+        margin-left: 1465px;
+        border-radius: 10px;
+        margin-top: 3450px;
+        transition: 0.1s ease-in-out;
+    } 
+    .triad:hover{
+        transition: 0.1s ease-in-out;
+        opacity: 90%;
+        cursor: pointer;
+    }
+    .silence{
+        position: absolute;
+        width: 275px;
+        margin-left: 580px;
+        border-radius: 10px;
+        margin-top: 3170px;
+        transition: 0.1s ease-in-out;
+    }
+    .silence:hover{
+        transition: 0.1s ease-in-out;
+        opacity: 90%;
+        cursor: pointer;
+    }
+    .miles{
+        position: absolute;
+        width: 275px;
+        margin-left: 1465px;
+        border-radius: 10px;
+        margin-top: 2490px;
+        transition: 0.1s ease-in-out;
+    } 
+    .miles:hover{
+        transition: 0.1s ease-in-out;
+        opacity: 90%;
+        cursor: pointer;
+    }
+    .matchday{
+        position: absolute;
+        width: 275px;
+        margin-left: 285px;
+        border-radius: 10px;
+        margin-top: 3280px;
+        transition: 0.1s ease-in-out;
+    }
+    .matchday:hover{
+        transition: 0.1s ease-in-out;
+        opacity: 90%;
+        cursor: pointer;
+    }
+    .doomsday{
+        position: absolute;
+        width: 275px;
+        margin-left: 1170px;
+        border-radius: 10px;
+        margin-top: 1010px;
+        transition: 0.1s ease-in-out;
+    } 
+    .doomsday:hover{
+        transition: 0.1s ease-in-out;
+        opacity: 90%;
+        cursor: pointer;
+    }
+    .metroman{
+        position: absolute;
+        width: 275px;
+        margin-left: 1170px;
+        border-radius: 10px;
+        margin-top: 1490px;
+        transition: 0.1s ease-in-out;
+    } 
+    .metroman:hover{
+        transition: 0.1s ease-in-out;
+        opacity: 90%;
+        cursor: pointer;
+    }
+    .interstellar{
+        position: absolute;
+        width: 275px;
+        margin-left: 1170px;
+        border-radius: 10px;
+        margin-top: 2790px;
+        transition: 0.1s ease-in-out;
+    }
+    .interstellar:hover{
+        transition: 0.1s ease-in-out;
+        opacity: 90%;
+        cursor: pointer;
+    }
+    .homelander{
+        position: absolute;
+        width: 275px;
+        margin-left: 1170px;
+        border-radius: 10px;
+        margin-top: 1490px;
+        transition: 0.1s ease-in-out;
+    } 
+    .homelander:hover{
+        transition: 0.1s ease-in-out;
+        opacity: 90%;
+        cursor: pointer;
+    }
+    .blacknoir{
+        position: absolute;
+        width: 275px;
+        margin-left: 580px;
+        border-radius: 10px;
+        margin-top: 2680px;
+        transition: 0.1s ease-in-out;
+    }
+    .blacknoir:hover{
+        transition: 0.1s ease-in-out;
+        opacity: 90%;
+        cursor: pointer;
+    }
+    .dune{
+        position: absolute;
+        width: 275px;
+        margin-left: 875px;
+        border-radius: 10px;
+        margin-top: 1840px;
+        border: 1px solid black;
+        transition: 0.1s ease-in-out;
+    } 
+    .dune:hover{
+        transition: 0.1s ease-in-out;
+        opacity: 90%;
+        cursor: pointer;
+    }
+    .batman{
+        position: absolute;
+        width: 275px;
+        margin-left: 875px;
+        border-radius: 10px;
+        margin-top: 2290px;
+        transition: 0.1s ease-in-out;
+    }
+    .batman:hover{
+        transition: 0.1s ease-in-out;
+        opacity: 90%;
+        cursor: pointer;
+    }
+    .brutal{
+        position: absolute;
+        width: 275px;
+        margin-left: 875px;
+        border-radius: 10px;
+        margin-top: 1370px;
+        border: 1px solid black;
+        transition: 0.1s ease-in-out;
+    } 
+    .brutal:hover{
+        transition: 0.1s ease-in-out;
+        opacity: 90%;
+        cursor: pointer;
+    }
+    .greece{
+        position: absolute;
+        width: 275px;
+        margin-left: 580px;
+        border-radius: 10px;
+        margin-top: 2325px;
+        transition: 0.1s ease-in-out;
+    }
+    .greece:hover{
+        transition: 0.1s ease-in-out;
+        opacity: 90%;
+        cursor: pointer;
+    }
+    .holy{
+        position: absolute;
+        width: 275px;
+        margin-left: 580px;
+        border-radius: 10px;
+        margin-top: 1500px;
+        transition: 0.1s ease-in-out;
+    } 
+    .holy:hover{
+        transition: 0.1s ease-in-out;
+        opacity: 90%;
+        cursor: pointer;
+    }
+    .pulp{
+        position: absolute;
+        width: 275px;
+        margin-left: 285px;
+        border-radius: 10px;
+        margin-top: 2710px;
+        transition: 0.1s ease-in-out;
+    }
+    .pulp:hover{
+        transition: 0.1s ease-in-out;
+        opacity: 90%;
+        cursor: pointer;
+    }
+    .thegodfather{
+        position: absolute;
+        width: 275px;
+        margin-left: 875px;
+        border-radius: 10px;
+        margin-top: 3315px;
+        transition: 0.1s ease-in-out;
+    } 
+    .thegodfather:hover{
+        transition: 0.1s ease-in-out;
+        opacity: 90%;
+        cursor: pointer;
+    }
+    .oppen{
+        position: absolute;
+        width: 275px;
+        margin-left: 285px;
+        border-radius: 10px;
+        margin-top: 2265px;
+        transition: 0.1s ease-in-out;
+    }
+    .oppen:hover{
+        transition: 0.1s ease-in-out;
+        opacity: 90%;
+        cursor: pointer;
+    }
+    .robert{
+        position: absolute;
+        width: 275px;
+        margin-left: 875px;
+        border-radius: 10px;
+        margin-top: 945px;
+        transition: 0.1s ease-in-out;
+    } 
+    .robert:hover{
+        transition: 0.1s ease-in-out;
+        opacity: 90%;
+        cursor: pointer;
+    }
+    .puskas{
+        position: absolute;
+        width: 275px;
+        margin-left: 580px;
+        border-radius: 10px;
+        margin-top: 1900px;
+        transition: 0.1s ease-in-out;
+    }
+    .puskas:hover{
+        transition: 0.1s ease-in-out;
+        opacity: 90%;
+        cursor: pointer;
+    }
+    .dexter{
+        position: absolute;
+        width: 275px;
+        margin-left: 580px;
+        border-radius: 10px;
+        margin-top: 985px;
+        border: 1px solid black;
+        transition: 0.1s ease-in-out;
+    } 
+    .dexter:hover{
+        transition: 0.1s ease-in-out;
+        opacity: 90%;
+        cursor: pointer;
+    }
+    .eggs{
+        position: absolute;
+        width: 275px;
+        margin-left: 1170px;
+        border-radius: 10px;
+        margin-top: 3535px;
+        transition: 0.1s ease-in-out;
+    }
+    .eggs:hover{
+        transition: 0.1s ease-in-out;
+        opacity: 90%;
+        cursor: pointer;
+    }
+    .butcher{
+        position: absolute;
+        width: 275px;
+        margin-left: 1465px;
+        border-radius: 10px;
+        margin-top: 1105px;
+        transition: 0.1s ease-in-out;
+    } 
+    .butcher:hover{
+        transition: 0.1s ease-in-out;
+        opacity: 90%;
+        cursor: pointer;
+    }
+    .carinspace{
+        position: absolute;
+        width: 275px;
+        margin-left: 1465px;
+        border-radius: 10px;
+        margin-top: 1500px;
+        transition: 0.1s ease-in-out;
+    }
+    .carinspace:hover{
+        transition: 0.1s ease-in-out;
+        opacity: 90%;
+        cursor: pointer;
+    }
+    .carindesert{
+        position: absolute;
+        width: 275px;
+        margin-left: 1465px;
+        border-radius: 10px;
+        margin-top: 535px;
+        transition: 0.1s ease-in-out;
+    }
+    .carindesert:hover{
+        transition: 0.1s ease-in-out;
+        opacity: 90%;
+        cursor: pointer;
+    }
+    .pinterest{
+        width: 29px;
+        height: 29px;
+    }
+    .home{
+        width: 30px;
+        height: 30px;
+    }
+    .create{
+        width: 28px;
+        height: 28px;
+    }
+    .notify{
+        width: 28px;
+        height: 28px;
+    }
+    .message{
+        width: 25px;
+        height: 25px;
+    }
+    .settings{
+        position: absolute;
+        width: 35px;
+        height: 35px;
+        margin-top: 850px;
+        margin-left: 21px;
+        z-index: 999;
+        position: fixed;
+        transition: 0.1s ease-in-out;
+    }
+    .iconsearch{
+        position: absolute;
+        width: 23px;
+        height: 23px;
+        opacity: 40%;
+        margin-left: 140px;
+        margin-top: 15px;
+        z-index: 100000000;
+        position: fixed;
+    }
+    .iconsearch:active{
+        opacity: 0;
+        transform: scale(0.7);
+    }
+    .sear:hover{
+        background-color: #dadada;
+    }
+    .sear{
+        margin-left: 120px;
+        width: 1600px;
+        height: 55px;
+        font-size: 20px;
+        padding-left: 50px;
+        background-color: #e1e1e1;
+        border: none;
+        box-shadow: none;
+        outline: none;
+        border-radius: 10px;
+        position: fixed;
+    }
+    .b{
+        position: absolute;
+        margin-left: 1789px;
+        margin-top: 5px;
+        font-weight: bold;
+        font-size: 16px;
+        width: 45px;
+        height: 45px;
+        border-radius: 50px;
+        background-color: #d0e2a8;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: fixed;
+        transition: 0.1s ease-in-out;
+    }
+    .b:hover{
+        background-color: #bccd97;
+        transition: 0.1s ease-in-out;
+        cursor: pointer;
+    }
+    .arrow{
+        position: absolute;
+        width: 1%;
+        height: 1.3%;
+        margin-left: 1850px;
+        margin-top: 22px;
+        opacity: 80%;
+        position: fixed;
+        transition: 0.3s ease-in-out;
+    }
+    .arrow:hover{
+        transition: 0.3s ease-in-out;
+        transform: rotate(180deg);
+        cursor: pointer;
+    }
+</style>
+</html>
